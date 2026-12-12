@@ -4,7 +4,8 @@ Hi there! I am Mithula Artigala. I love local AI and integrating local models in
 
 Here are my **notable work.**
 
-- [ONCard](https://github.com/mithulaartigala/ONCard): An AI powered study app which helps students memorize and general math, science and other subjects more effectively.
+- [ONCard (Legacy—not supported)](https://github.com/mithulaartigala/ONCard): An AI powered study app which helps students memorize and general math, science and other subjects more effectively. ONCard learns about the user as they use the app for better recommendations. 
+- [Prompt Resampler (v1-Alpha)](https://huggingface.co/collections/mithulaartigala/prompt-resampler-9b-alpha): A family of models (2B and 9B) to make similar looking prompts to have more prompts for stages of training a model (eg: SFT -> RL) or just simply increasing the number of samples you have
 
 
 You can **reach me** through these platforms.
