@@ -1,79 +1,21 @@
-<div align="center">
+# Mithula Artigala
 
-<h1>Mithula Artigala</h1>
+Hi there! I am Mithula Artigala. I love local AI and integrating local models into apps. I find interest in pre training, fine tuning, and doing RL for casual attention decoder only language models.
 
-<p>
-  Hi there! I am Mithula Artigala.<br>
-  I love local AI and integrating local models into apps.
-</p>
+Here are my **notable work.**
 
-<p>
-  <kbd>Local AI</kbd>
-  <kbd>Machine Learning</kbd>
-  <kbd>Rust</kbd>
-  <kbd>Python</kbd>
-</p>
+- [ONCard](https://github.com/mithulaartigala/ONCard): An AI powered study app which helps students memorize and general math, science and other subjects more effectively.
 
-</div>
 
-<br>
+You can **reach me** through these platforms.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- [Instagram](https://www.instagram.com/mithulaartigala/)
+- [LinkedIn](https://www.linkedin.com/in/mithula-artigala-899153370/)
+- [X (formerly Twitter)](https://x.com/mithulaartigala)
+- [Email](mailto:artigalamithula@gmail.com)
 
-<h3>🧠 ONCard</h3>
+Find **more of my work** on.
 
-Local study app which uses ML models to track your progress and help you study.
-
-<br>
-
-<a href="YOUR_LINK"><b>View project →</b></a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>⚡ QyrouCode</h3>
-
-Uses local reasoning models to do agentic coding inspired by OpenCode.
-
-<br>
-
-<a href="YOUR_LINK"><b>View project →</b></a>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<h2>How to Reach Me</h2>
-
-<table>
-<tr>
-<td><b>Email</b></td>
-<td><a href="mailto:artigalamithula@gmail.com">artigalamithula@gmail.com</a></td>
-</tr>
-
-<tr>
-<td><b>Discord</b></td>
-<td><code>only__mighty</code></td>
-</tr>
-</table>
-
-<br>
-
-<h2>Socials</h2>
-
-<p>
-<b>GitHub:</b> [GitHub](https://github.com/mithulaartigala/)<br>
-<b>Hugging Face:</b> <a href="#">QyrouNet-AI</a><br>
-<b>LinkedIn:</b> <a href="#">Mithula</a>
-</p>
-
-<hr>
-
-<div align="center">
-<sub>If you found my work helpful, you can help me by following me or starring your favorite repo! 😁</sub>
-</div>
+- [GitHub](https://github.com/mithulaartigala)
+- [Hugging Face](https://huggingface.co/mithulaartigala)
+- [SupraLabs HF](https://huggingface.co/SupraLabs)
